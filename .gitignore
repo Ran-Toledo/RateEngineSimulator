@@ -1,0 +1,7 @@
+RateEngine.API/bin
+RateEngine.API/obj
+RateEngine.API/.vs
+RateEngine.Core/out
+RateEngine.Core/build
+RateEngine.Core/.vs
+.vs/
